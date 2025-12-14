@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - GlucoMate</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            color: #2d3748;
+            background: linear-gradient(135deg, #56CCF2 0%, #2F80ED 100%);
+            min-height: 100vh;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, rgba(86, 204, 242, 0.95) 0%, rgba(47, 128, 237, 0.95) 100%);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            animation: fadeInDown 0.8s ease;
+        }
+        
+        .header .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
+        
+        .header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            font-weight: 300;
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: -3rem auto 2rem;
+            padding: 0 1.5rem;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .content {
+            background: white;
+            padding: 3rem;
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            animation: slideUp 0.6s ease;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .last-updated {
+            background: linear-gradient(135deg, #E3F2FD 0%, #BBDEFB 100%);
+            padding: 1.25rem;
+            border-radius: 12px;
+            margin-bottom: 2.5rem;
+            border-left: 5px solid #56CCF2;
+            box-shadow: 0 4px 12px rgba(86, 204, 242, 0.15);
+        }
+        
+        .last-updated strong {
+            color: #2F80ED;
+            font-weight: 700;
+        }
+        
+        h2 {
+            color: #1a202c;
+            margin: 3rem 0 1.5rem 0;
+            font-size: 2rem;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 0.75rem;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #56CCF2, #2F80ED);
+            border-radius: 2px;
+        }
+        
+        h2:first-of-type {
+            margin-top: 0;
+        }
+        
+        h3 {
+            color: #2d3748;
+            margin: 2rem 0 1rem 0;
+            font-size: 1.4rem;
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 1.25rem;
+            color: #4a5568;
+            font-size: 1.05rem;
+        }
+        
+        ul {
+            margin: 1.25rem 0 1.5rem 2rem;
+            color: #4a5568;
+        }
+        
+        ul li {
+            margin-bottom: 0.75rem;
+            line-height: 1.8;
+        }
+        
+        ul li strong {
+            color: #2d3748;
+        }
+        
+        .highlight {
+            background: linear-gradient(135deg, #FFF9C4 0%, #FFF59D 100%);
+            padding: 2rem;
+            border-radius: 16px;
+            margin: 2rem 0;
+            border-left: 5px solid #FBC02D;
+            box-shadow: 0 4px 16px rgba(251, 192, 45, 0.2);
+            position: relative;
+        }
+        
+        .highlight::before {
+            content: '🔒';
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            font-size: 2rem;
+            background: white;
+            padding: 0.5rem;
+            border-radius: 50%;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .highlight strong {
+            font-size: 1.15rem;
+            color: #F57C00;
+        }
+        
+        .contact-box {
+            background: linear-gradient(135deg, #E8F5E9 0%, #C8E6C9 100%);
+            padding: 2rem;
+            border-radius: 16px;
+            margin: 2.5rem 0;
+            border-left: 5px solid #4CAF50;
+            box-shadow: 0 4px 16px rgba(76, 175, 80, 0.2);
+        }
+        
+        .contact-box h3 {
+            color: #2E7D32;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+        
+        .contact-info {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        .contact-info a {
+            color: #2F80ED;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-info a:hover {
+            color: #56CCF2;
+            text-decoration: underline;
+        }
+        
+        .icon-list {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .icon-list li {
+            padding-left: 2rem;
+            position: relative;
+        }
+        
+        .icon-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .feature-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 2px solid #dee2e6;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+        }
+        
+        .feature-card h4 {
+            color: #2F80ED;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            color: white;
+            font-size: 1rem;
+            background: rgba(0,0,0,0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .footer p {
+            color: rgba(255,255,255,0.9);
+        }
+        
+        a {
+            color: #2F80ED;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        a:hover {
+            color: #56CCF2;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #56CCF2, #2F80ED);
+            color: white;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-left: 0.5rem;
+            box-shadow: 0 2px 8px rgba(86, 204, 242, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .header .icon {
+                font-size: 3rem;
+            }
+            
+            .content {
+                padding: 2rem 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.6rem;
+            }
+            
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <div class="icon">🩸</div>
+            <h1>GlucoMate</h1>
+            <p>Privacy Policy <span class="badge">Privacy First</span></p>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="content">
+            <div class="last-updated">
+                <strong>Last Updated:</strong> December 14, 2025
+            </div>
+            
+            <h2>Our Commitment to Your Privacy</h2>
+            <p>
+                At GlucoMate, we take your privacy seriously. This Privacy Policy explains how our blood sugar tracking application handles your personal health information. The short version: <strong>We don't collect, store, or share any of your data.</strong>
+            </p>
+            
+            <div class="highlight">
+                <strong>Your Data Stays on Your Device</strong><br>
+                All your glucose readings, notes, and health information are stored locally on your device. We have no servers, no cloud storage, and no way to access your information.
+            </div>
+            
+            <h2>Information We Don't Collect</h2>
+            <p>GlucoMate is designed with privacy at its core. Here's what we DON'T do:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>🚫 No Account Required</h4>
+                    <p>Use the app instantly without any registration or personal information.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🔒 No Data Transmission</h4>
+                    <p>Your health data never leaves your device. Ever.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>📊 No Analytics</h4>
+                    <p>We don't track how you use the app or collect usage statistics.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🚷 No Third-Party Services</h4>
+                    <p>No analytics, advertising, or tracking services integrated.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>☁️ No Cloud Backup</h4>
+                    <p>Your data is not automatically backed up to any cloud service.</p>
+                </div>
+                <div class="feature-card">
+                    <h4>🎯 No Ads</h4>
+                    <p>Completely ad-free experience, now and forever.</p>
+                </div>
+            </div>
+            
+            <h2>Data Storage</h2>
+            <h3>Local Storage Only</h3>
+            <p>
+                All your health information is stored in a local database on your device using SQLite. This includes:
+            </p>
+            <ul class="icon-list">
+                <li>Blood glucose readings and measurements</li>
+                <li>Timestamps of when readings were taken</li>
+                <li>Meal timing notes (Pre-Meal, Post-Meal, etc.)</li>
+                <li>Personal notes you add to readings</li>
+                <li>Generated PDF reports</li>
+            </ul>
+            
+            <h3>You Control Your Data</h3>
+            <p>Since all data is stored locally on your device:</p>
+            <ul class="icon-list">
+                <li>You can delete any reading at any time</li>
+                <li>Uninstalling the app removes all your data</li>
+                <li>Your data is only accessible through the GlucoMate app on your device</li>
+                <li>No one else can access your health information through our app</li>
+            </ul>
+            
+            <h2>App Permissions</h2>
+            <p>GlucoMate requests only the permissions necessary for its core functionality:</p>
+            
+            <h3>📲 Notifications</h3>
+            <p>
+                We request permission to send local notifications to remind you to log your glucose readings. These notifications are generated entirely on your device and don't send any information externally.
+            </p>
+            
+            <h3>💾 Storage</h3>
+            <p>
+                We need storage permission to save your glucose readings in the local database and to generate PDF reports on your device.
+            </p>
+            
+            <h3>📤 File Sharing</h3>
+            <p>
+                When you choose to export and share PDF reports, we use your device's native sharing capabilities. You control where and with whom these reports are shared.
+            </p>
+            
+            <h2>PDF Reports and Sharing</h2>
+            <p>
+                GlucoMate allows you to generate PDF reports of your glucose data. These reports are:
+            </p>
+            <ul class="icon-list">
+                <li>Created locally on your device</li>
+                <li>Only shared when you explicitly choose to share them</li>
+                <li>Shared using your device's native sharing options (email, messaging apps, etc.)</li>
+                <li>Never sent to us or stored on our servers</li>
+            </ul>
+            <p>
+                <strong>Important:</strong> Once you share a PDF report, it's subject to the privacy policies of the service you share it through (email, messaging app, cloud storage, etc.).
+            </p>
+            
+            <h2>Third-Party Services</h2>
+            <p>
+                GlucoMate operates completely offline and does not integrate with any third-party services for:
+            </p>
+            <ul class="icon-list">
+                <li>Analytics or tracking</li>
+                <li>Advertising</li>
+                <li>Cloud storage or backup</li>
+                <li>Social media integration</li>
+                <li>Payment processing (the app is free)</li>
+            </ul>
+            
+            <h2>Children's Privacy</h2>
+            <p>
+                GlucoMate is not intended for use by children under the age of 13 without parental supervision. We do not knowingly collect information from children. Since all data is stored locally and we don't collect any information, parents can confidently help their children use the app to track glucose levels.
+            </p>
+            
+            <h2>Data Security</h2>
+            <p>
+                While we don't collect your data, we take security seriously:
+            </p>
+            <ul class="icon-list">
+                <li>Your data is protected by your device's security features (PIN, fingerprint, face unlock, etc.)</li>
+                <li>Data is stored in a local database that's only accessible by the GlucoMate app</li>
+                <li>We recommend keeping your device secure with a strong passcode</li>
+                <li>Regular app updates may include security improvements</li>
+            </ul>
+            
+            <h2>Your Rights</h2>
+            <p>Since all your data is stored locally on your device, you have complete control:</p>
+            <ul class="icon-list">
+                <li><strong>Access:</strong> View all your data anytime through the app</li>
+                <li><strong>Modify:</strong> Edit any glucose reading or note</li>
+                <li><strong>Delete:</strong> Remove individual readings or clear all data</li>
+                <li><strong>Export:</strong> Generate PDF reports of your data</li>
+                <li><strong>Portability:</strong> Export your data in PDF format to share with healthcare providers</li>
+            </ul>
+            
+            <h2>Medical Disclaimer</h2>
+            <p>
+                GlucoMate is a tracking tool and is not a medical device. It does not provide medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals regarding your diabetes management and any health concerns.
+            </p>
+            
+            <h2>Changes to This Privacy Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. Any changes will be reflected with an updated "Last Updated" date at the top of this page. We encourage you to review this Privacy Policy periodically. Continued use of the app after changes indicates your acceptance of the updated policy.
+            </p>
+            
+            <h2>Open Source</h2>
+            <p>
+                GlucoMate is built with transparency in mind. If you're technically inclined, you can verify our privacy claims by reviewing the app's behavior and local storage implementation.
+            </p>
+            
+            <div class="contact-box">
+                <h3>📧 Contact Us</h3>
+                <p>
+                    If you have any questions or concerns about this Privacy Policy or how GlucoMate handles your data, please contact us:
+                </p>
+                <div class="contact-info">
+                    <p>
+                        <strong>Email:</strong> <a href="mailto:jaydeepsitapara49@gmail.com">jaydeepsitapara49@gmail.com</a><br>
+                        <strong>Developer:</strong> Jaydeep Sitapara
+                    </p>
+                    <p style="margin-top: 1rem; font-size: 0.95rem; color: #666;">
+                        We typically respond within 48 hours.
+                    </p>
+                </div>
+            </div>
+            
+            <h2>Summary</h2>
+            <div class="highlight">
+                <strong>The Bottom Line:</strong>
+                <ul class="icon-list" style="margin-top: 1rem;">
+                    <li>All data stays on your device</li>
+                    <li>No accounts, no servers, no cloud</li>
+                    <li>You have complete control over your data</li>
+                    <li>No tracking, no analytics, no ads</li>
+                    <li>100% private and offline</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>&copy; 2025 GlucoMate - Blood Sugar Tracker. All rights reserved.</p>
+        <p>Made with ❤️ for better diabetes management</p>
+    </div>
+</body>
+</html>
